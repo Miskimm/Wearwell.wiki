@@ -65,23 +65,13 @@ Contact beats no contact: if matching fails, we still deliver “Ghost-Buddy” 
 
 Make groupness cheap and fast: leverage location windows (geofence) to form ad-hoc true-group moments—brief, cohesive sessions are preferable to big, loose “classes.”
 
-<html><body>
-<!--StartFragment--><html><head></head><body>
-Research claim | Our UI / flow decision
--- | --
-Social support → ↑ enjoyment/energy → ↗ performance without more effort. (PLOS) | Lightweight social cues (presence, synchronized countdown, post-run “both done” card), no pressure metrics.
-Cohesive groups outperform standard classes; contact > no contact for adherence. | Default to 1:1 or micro-squads at a specific place/time; if no match, Ghost-Buddy provides contact-like support.
-Belonging & support > evaluation/competition for sustained engagement. (PLOS) | Suppress public leaderboards; show pace bands / availability windows only for fit & safety; keep sharing opt-in.
+## How these two papers jointly anchor our product choices
 
-</body></html><!--EndFragment-->
-</body>
-</html>| Research claim                                                                            | Our UI / flow decision                                                                                                       |
-| ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Social support → ↑ enjoyment/energy → ↗ performance **without more effort**. ([[PLOS](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable)][1])  | **Lightweight social cues** (presence, synchronized countdown, post-run “both done” card), no pressure metrics.              |
-| **Cohesive groups** outperform standard classes; **contact** > no contact for adherence.  | Default to **1:1 or micro-squads** at a **specific place/time**; if no match, **Ghost-Buddy** provides contact-like support. |
-| Belonging & support > evaluation/competition for sustained engagement. ([[PLOS](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable)][1])        | Suppress public leaderboards; show **pace bands / availability windows** only for fit & safety; keep sharing **opt-in**.     |
+Taken together, these two studies provide a strong foundation for why our project emphasizes buddying and micro-groups rather than solo or large-scale solutions. Davis et al. (2021) show that when runners experience social support and belonging, they feel more energized and enjoy their activity more, which in turn leads to better performance without the perception of extra effort. This finding encourages us to design for positive social cues such as shared start times, synchronized countdowns, and light mutual encouragement, while deliberately avoiding features that could feel evaluative or pressuring, like public leaderboards. The key is to create a sense of being supported, not judged.
 
-[1]: https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable "Social reward and support effects on exercise experiences and performance: Evidence from parkrun"
+Burke et al.’s meta-analysis (2006) strengthens this direction by demonstrating that “true groups” built around cohesion and contact consistently outperform both standard exercise classes and solo/home approaches. Even minimal forms of contact, such as a regular check-in, produce better adherence than exercising entirely alone. This evidence validates our decision to focus on 1:1 matches and small squads, where cohesion can naturally form around a shared location and time. It also justifies our inclusion of a fallback “Ghost-Buddy” mode: even if a user cannot find a real partner, providing a simulated sense of contact is still better than leaving them completely alone.
+
+In combination, these papers tell us that the most effective way to help people stick with running is to engineer small, cohesive, and supportive moments of togetherness. Our design choices—geofenced micro-squads, readiness signals, shared completion tokens, and a privacy-first matching process—all derive directly from this literature. They ensure the app delivers the kind of social reinforcement and group cohesion that research shows makes the biggest difference to adherence.
 
 # User pain points (summary)
 
