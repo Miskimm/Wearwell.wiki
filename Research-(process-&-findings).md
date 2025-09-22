@@ -35,5 +35,3 @@ Scheduling friction (finding a time/place that fits) kills intent.
 Uncertainty about fit (pace, distance, vibe) leads to no-show or mismatch.
 
 Safety/comfort concerns with meeting strangers or traveling far to meet.
-
-Too much data / pressure (public stats, leaderboards) can be demotivating.
