@@ -36,4 +36,4 @@ dramatically, Therefore we plan to tag a label base on personal running rate whi
 **Zhuoding Liu**: In charge of running schedual page, desgining time picker, location selector for users to set up their running schedual with their running buddys.
 ***
 
-**Hongbiao Ye**: Led and making surveys (totally received 50 completed survey) and provide data for team members to analysis is there any issue? and how can we deal with these issues. Moreover, designing final confirmation page and link all the page smoothly and coordinating team's presentation.
+**Hongbiao Ye**: Led and making surveys (totally received 74 completed survey) and provide data for team members to analysis is there any issue? and how can we deal with these issues. Moreover, designing final confirmation page and link all the page smoothly and coordinating team's presentation.
