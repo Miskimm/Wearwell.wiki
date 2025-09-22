@@ -7,19 +7,19 @@
 
 From hardware sensors → to cloud → to live charts on the web:
 
-*Hardware Sensors & MCU
+* Hardware Sensors & MCU
 
 Heart rate & SpO₂ (MAX30102), steps & acceleration (ADXL345), temperature (DS18B20), GPS, RTC, buttons.
 
 The microcontroller collects and formats these signals into simple text lines (ending with \r\n).
 
-*Bluetooth Transmission (HC-05)
+* Bluetooth Transmission (HC-05)
 
 Data is sent wirelessly using Classic Bluetooth SPP.
 
 Each line contains a timestamp and sensor readings (e.g., BPM, steps, temperature).
 
-*Android Gateway App
+* Android Gateway App
 
 Connects to HC-05 with BluetoothSocket.
 
@@ -29,7 +29,7 @@ Uploads parsed results (1 Hz) to Firebase Firestore.
 
 Handles reconnects and offline caching automatically.
 
-*Firebase Cloud
+* Firebase Cloud
 
 Firestore stores raw samples in a structured collection.
 
@@ -37,7 +37,7 @@ Authentication (start with anonymous login) ensures each user only sees their ow
 
 Optional Cloud Functions can later calculate sessions or aggregated results.
 
-*Web Dashboard (Browser)
+* Web Dashboard (Browser)
 
 A web page subscribes to Firestore in real time.
 
@@ -49,7 +49,7 @@ Heart rate zone classification & a simple effort score.
 
 Charts (Chart.js/Recharts) display heart rate & cadence trends live.
 
-*Future Extensions
+* Future Extensions
 
 Add session management (start/stop workout).
 
@@ -81,7 +81,7 @@ Web Client (HTML/JS/React) → calculate cadence/score → Chart.js/Recharts
 
 ## 2) Hardware Data (what we send)
 
-
+<img width="1269" height="597" alt="图片" src="https://github.com/user-attachments/assets/da35c7e7-7f0e-4f33-926b-10a349cb9e9d" />
 
 * **MAX30102**: heart rate (BPM), SpO₂ (optional for later).
 * **ADXL345**: acceleration (for future running dynamics); in v1 we derive **step cadence** from step counter deltas.
