@@ -1,14 +1,25 @@
-# Survey (ongoing; current n = ___)
+# Survey (ongoing; current n = \_\_\_)
 
-Most respondents report dropping out when running alone, especially after work or on bad-weather days.
+We distributed an online survey to understand how often people run, what distances they prefer, and what social/matching features would best support them. Below are the **key findings** emerging from the current responses:
 
-Strong interest in having a buddy but want flexible scheduling (short notice, short windows) rather than fixed weekly slots.
+* **Running frequency & distance**:
+  Most respondents fall into the **2–3 runs per week** range, with a typical distance of **3–5 km**. This shows that many runners are recreational rather than endurance-focused, which is the population our app is most relevant to.
 
-Runners want basic capability signals before matching: pace band, preferred distance/time, and availability window.
+* **Distance suitability for matching**:
+  A clear majority consider **5 km a suitable distance** for matching purposes. This suggests that designing the app around a **default 5 km session** could appeal to the largest group of users.
 
-Comfort & safety matter: prefer nearby start points and light-touch contact (no phone numbers up front).
+* **Preferred pace levels**:
+  Respondents most often chose **“intermediate” pace**, though some indicated a preference for beginners or advanced partners. Importantly, several selected **“no preference”**, showing there is value in offering **both flexible and filtered matching modes**.
 
-Preference split: many favor 1:1 or micro-group (2–3) over large groups; leaderboards are less appealing than low-pressure mutual accountability.
+* **Automatic matching by pace**:
+  Most respondents believe that **automatic pace-based matching would be helpful**, confirming that this should be a **core feature** of our prototype.
+
+* **Impact of lacking a buddy**:
+  A majority report having **sometimes or often reduced running due to not having a partner**. This strongly validates our central problem statement: **running alone often leads to drop-off**.
+
+* **Preference for buddy vs. group**:
+  While some like the idea of small groups, most indicate they prefer to be matched with **just one buddy**. This supports our design decision to emphasize **1:1 matching first**, with group options as an extension.
+
 
 # Interviews / observations / probes
 
