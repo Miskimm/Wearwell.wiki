@@ -21,11 +21,26 @@ We distributed an online survey to understand how often people run, what distanc
   While some like the idea of small groups, most indicate they prefer to be matched with **just one buddy**. This supports our design decision to emphasize **1:1 matching first**, with group options as an extension.
 
 
-# Interviews / observations / probes
+# Interviews 
 
 We ran several short context interviews at Riverside Walkway and school gyms (5–10 min) focusing on when people are most willing to start, what stops them, and what info they need to say “yes.”
 
-We are preparing a cultural probe kit (route stickers + “who would you run with?” prompt) to capture spontaneous moments and preferred locations.
+
+# Observation (Social Media Mining)
+
+To complement our surveys and interviews, we also ran a small-scale observation study by collecting publicly available posts from social media platforms. Using a simple Python script, we searched for keywords related to the difficulty of maintaining running habits. Examples of keywords included:
+
+* *“hard to keep running”*
+* *“quit running after a few weeks”*
+* *“running alone is boring”*
+* *“lost motivation to run”*
+
+From the collected data, a recurring theme emerged: **most people who reported failing to maintain a running routine described themselves as running alone**. Posts frequently highlighted the lack of accountability and companionship as a key factor in giving up.
+
+In contrast, those who shared positive stories often emphasized the role of friends or running partners. Many mentioned that **exercising together provided encouragement and motivation**, making it easier to sustain the habit. In some cases, people described how friends acted as strong accountability partners—for example, **calling them when they skipped a run, asking if they were unwell, and urging them not to give up**. While this added a sense of pressure, it was generally perceived as a **constructive and motivating force** that helped them persist.
+
+These observational insights reinforce our survey and literature findings: **social connection is a powerful driver of adherence**, and designing mechanisms for buddy support and gentle accountability should be central to our prototype.
+
 
 # Literature support : What exactly informed our design?
 ## 1) Davis, MacCarron & Cohen (2021) — PLOS ONE: Social reward/support ↗ positive exercise experience; energy ↗ performance
