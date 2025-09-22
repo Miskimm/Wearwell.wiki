@@ -42,6 +42,52 @@ Micro-groups / 1:1 should include encouraging cues that raise subjective energy 
 
 Belonging over evaluation: we emphasize co-presence at a place (track, park, campus gate) and opt-in small squads, aligning with the paper’s recommendation to leverage support & social reward (belonging) rather than evaluative comparisons.
 
+## 2) Burke, Carron, Eys, Ntoumanis & Estabrooks (2006) — Meta-analysis: “True groups” > standard classes ≈ home+contact > home-alone
+
+Link: [Group versus individual approach? A meta-analysis of the effectiveness of interventions to promote physical activity](https://research.birmingham.ac.uk/en/publications/group-versus-individual-approach-a-meta-analysis-of-the-effective)
+
+What they did (scope)
+Synthesised 44 studies / 214 effect sizes comparing four contexts:
+
+Home without contact, 2) Home with some contact, 3) Standard exercise classes, 4) “True groups” using group-dynamics principles to build cohesion. 
+
+Load-bearing findings we use
+
+Consistent pattern across outcomes (adherence, social interaction, QoL, physiological/functional): “True groups” were superior to standard classes, which did not differ from home with contact; home with contact > home without contact. (Abstract) 
+
+Practical takeaway: contact & social support are invaluable; a close-knit, cohesive group is the optimal context for adherence in the short term. (Discussion) 
+
+Evidence → Design decisions
+
+Design for cohesion, not just co-attendance: our Micro-Squad (2–3) / 1:1 mode uses shared start point + synchronized countdown + shared “we finished” token to create mini-cohesion, not merely listing people nearby.
+
+Contact beats no contact: if matching fails, we still deliver “Ghost-Buddy” (supportive prompts / rhythm) so the runner experiences perceived contact, consistent with meta-analytic evidence that even home+contact outperforms home-alone. 
+
+Make groupness cheap and fast: leverage location windows (geofence) to form ad-hoc true-group moments—brief, cohesive sessions are preferable to big, loose “classes.”
+
+<html><body>
+<!--StartFragment--><h2 data-start="4635" data-end="4693">How these two papers jointly anchor our product choices</h2>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+Research claim | Our UI / flow decision
+-- | --
+Social support → ↑ enjoyment/energy → ↗ performance without more effort. PLOS | Lightweight social cues (presence, synchronized countdown, post-run “both done” card), no pressure metrics.
+Cohesive groups outperform standard classes; contact > no contact for adherence. pure-oai.bham.ac.uk | Default to 1:1 or micro-squads at a specific place/time; if no match, Ghost-Buddy provides contact-like support.
+Belonging & support > evaluation/competition for sustained engagement. PLOS | Suppress public leaderboards; show pace bands / availability windows only for fit & safety; keep sharing opt-in.
+
+</div></div><!--EndFragment-->
+</body>
+</html>How these two papers jointly anchor our product choices
+Research claim	Our UI / flow decision
+Social support → ↑ enjoyment/energy → ↗ performance without more effort. 
+[PLOS](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable)
+	Lightweight social cues (presence, synchronized countdown, post-run “both done” card), no pressure metrics.
+Cohesive groups outperform standard classes; contact > no contact for adherence. 
+[pure-oai.bham.ac.uk](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/2920673/BurkeNtoumanisGroupIndividualApproach.pdf)
+	Default to 1:1 or micro-squads at a specific place/time; if no match, Ghost-Buddy provides contact-like support.
+Belonging & support > evaluation/competition for sustained engagement. 
+[PLOS](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable)
+	Suppress public leaderboards; show pace bands / availability windows only for fit & safety; keep sharing opt-in.
+
 # User pain points (summary)
 
 Hard to initiate a run alone; motivation decays fast without social cues.
