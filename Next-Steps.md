@@ -1,9 +1,61 @@
 # Functional Prototype Development Direction
-
 > **Goal:** Ship a working, end-to-end **functional prototype** that streams real-world data from our wearable hardware to a **web dashboard** with **real-time charts**.
 > **Route:** **Android as gateway → Firebase cloud → Browser (web) with in-browser processing & charts.**
 
 ---
+## 0)Full Project Flow (End-to-End Summary)
+
+From hardware sensors → to cloud → to live charts on the web:
+
+Hardware Sensors & MCU
+
+Heart rate & SpO₂ (MAX30102), steps & acceleration (ADXL345), temperature (DS18B20), GPS, RTC, buttons.
+
+The microcontroller collects and formats these signals into simple text lines (ending with \r\n).
+
+Bluetooth Transmission (HC-05)
+
+Data is sent wirelessly using Classic Bluetooth SPP.
+
+Each line contains a timestamp and sensor readings (e.g., BPM, steps, temperature).
+
+Android Gateway App
+
+Connects to HC-05 with BluetoothSocket.
+
+Reads the byte stream, splits messages, validates data.
+
+Uploads parsed results (1 Hz) to Firebase Firestore.
+
+Handles reconnects and offline caching automatically.
+
+Firebase Cloud
+
+Firestore stores raw samples in a structured collection.
+
+Authentication (start with anonymous login) ensures each user only sees their own data.
+
+Optional Cloud Functions can later calculate sessions or aggregated results.
+
+Web Dashboard (Browser)
+
+A web page subscribes to Firestore in real time.
+
+In the browser we do lightweight data processing:
+
+Resampling, smoothing, cadence calculation.
+
+Heart rate zone classification & a simple effort score.
+
+Charts (Chart.js/Recharts) display heart rate & cadence trends live.
+
+Future Extensions
+
+Add session management (start/stop workout).
+
+Cloud Functions for unified scoring logic.
+
+Historical charts and weekly reports.
 
 ## 1) System Overview (hardware → web)
 
