@@ -3,7 +3,7 @@
 > **Route:** **Android as gateway → Firebase cloud → Browser (web) with in-browser processing & charts.**
 
 ---
-## 0)Full Project Flow (End-to-End Summary)
+## 0) Full Project Flow (End-to-End Summary)
 
 From hardware sensors → to cloud → to live charts on the web:
 
