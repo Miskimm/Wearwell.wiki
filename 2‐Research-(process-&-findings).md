@@ -21,9 +21,40 @@ We distributed an online survey to understand how often people run, what distanc
   While some like the idea of small groups, most indicate they prefer to be matched with **just one buddy**. This supports our design decision to emphasize **1:1 matching first**, with group options as an extension.
 
 
-# Interviews 
+# Interviews (Toowong River Path & Campus Sports Hall)
 
-We ran several short context interviews at Riverside Walkway and school gyms (5–10 min) focusing on when people are most willing to start, what stops them, and what info they need to say “yes.”
+**Locations & participants**
+
+* **Toowong riverside running path** and the **university sports hall/gym**.
+* Approach runners or people visibly exercising (pre-run, post-run, or on a short break).
+* Target mix: solo runners and pairs/small groups; different pace levels and genders.
+
+**Recruitment & ethics**
+
+* Intercept, introduce study (1–2 sentences), obtain **verbal consent**; no full names collected.
+* Offer opt-out at any time; no audio if they prefer notes only.
+* Avoid recording exact home/work locations.
+
+**Format & duration**
+
+* **Semi-structured, 5–10 minutes** each, done **in situ** (standing chat or on a bench near the path/hall).
+
+**Guiding prompts **
+
+1. *When do you usually run/work out here? Alone or with someone? Why?*
+2. *Tell me about a time you kept the habit for a few weeks—what helped?*
+3. *Tell me about a time you dropped off—what got in the way? (weather, timing, safety, boredom?)*
+4. *If you could find a buddy quickly, what info would you need to say “yes”? (pace band, start point, time window)*
+5. *How would you feel about seeing who’s “ready now” within 300–500 m?*
+6. *1:1 vs micro-group (2–3): which suits you here? Why?*
+
+
+**What we’ll code for (quick analysis tags)**
+
+* **Initiation triggers** (arriving at path/gym, after class/work).
+* **Barriers** (scheduling, safety, boredom, “no buddy”).
+* **Buddy preferences** (1:1 vs micro-group, info needs before agreeing).
+
 
 
 # Observation (Social Media Mining)
