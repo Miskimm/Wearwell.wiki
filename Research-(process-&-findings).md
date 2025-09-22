@@ -1,9 +1,13 @@
 # Survey (ongoing; current n = ___)
 
 Most respondents report dropping out when running alone, especially after work or on bad-weather days.
+
 Strong interest in having a buddy but want flexible scheduling (short notice, short windows) rather than fixed weekly slots.
+
 Runners want basic capability signals before matching: pace band, preferred distance/time, and availability window.
+
 Comfort & safety matter: prefer nearby start points and light-touch contact (no phone numbers up front).
+
 Preference split: many favor 1:1 or micro-group (2–3) over large groups; leaderboards are less appealing than low-pressure mutual accountability.
 
 # Interviews / observations / probes
