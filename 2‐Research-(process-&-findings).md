@@ -129,6 +129,13 @@ Burke et al.’s meta-analysis (2006) strengthens this direction by demonstratin
 
 In combination, these papers tell us that the most effective way to help people stick with running is to engineer small, cohesive, and supportive moments of togetherness. Our design choices—geofenced micro-squads, readiness signals, shared completion tokens, and a privacy-first matching process—all derive directly from this literature. They ensure the app delivers the kind of social reinforcement and group cohesion that research shows makes the biggest difference to adherence.
 
+# Further research
+## 1)Leisure-Time Running Reduces All-Cause and Cardiovascular Mortality Risk
+This research shows that compare to those person who does not run, the individual who even has only short run in their leisure time can dramatically reduce the risk of death. Therefore, we picked running as our focusing point, we believe that this app could make people enjoy running and help our users to stick with it.
+
+## 2)EXERCISE ADHERENCE/ TRANSLATING THE EVIDENCE ON BARRIERS AND FACILITATORS INTO PRACTICE
+Even though this article does not mention that people cannot consist to work out because they lack of working out buddy, it indeed talk about several barries, social support is one of the ostacles which may affect individuals‘ willingness to stick with exercise. This article provided us an angle that we can deeply research this issue. And via observation and conducting survey, we found out may be lacking of exercise buddy is one of the main problems.
+
 # User pain points (summary)
 
 Hard to initiate a run alone; motivation decays fast without social cues.
