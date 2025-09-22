@@ -23,7 +23,7 @@ We distributed an online survey to understand how often people run, what distanc
 
 # Interviews / observations / probes
 
-We ran/are planning short context interviews at campus tracks and gyms (15–30 min) focusing on when people are most willing to start, what stops them, and what info they need to say “yes.”
+We ran/are planning short context interviews at river side truck and school gyms (15–30 min) focusing on when people are most willing to start, what stops them, and what info they need to say “yes.”
 
 We are preparing a cultural probe kit (route stickers + “who would you run with?” prompt) to capture spontaneous moments and preferred locations.
 
