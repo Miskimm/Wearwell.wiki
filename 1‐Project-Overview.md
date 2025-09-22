@@ -16,7 +16,9 @@ dramatically, Therefore we plan to tag a label base on personal running rate whi
 ***
 
 **Zhuoyang pei**: Focus on running detail page. Designing personal detail for each users which demostrate users' running speed rate and running frequency for other users to provide a clear personal profile for other users. Further more, peiyang also concentrated to physical technologies and planning to use integrating microcontroller and various censors to achieve the feature like real-time location and nearby users matching.
+***
 
 **Zhuoding Liu**: In charge of running schedual page, desgining time picker, location selector for users to set up their running schedual with their running buddys.
+***
 
 **Hongbiao Ye **: Led and making surveys (totally received 50 completed survey) and provide data for team members to analysis is there any issue? and how can we deal with these issues. Moreover, designing final confirmation page and link all the page smoothly and coordinating team's presentation.
