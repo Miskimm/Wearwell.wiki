@@ -66,27 +66,22 @@ Contact beats no contact: if matching fails, we still deliver “Ghost-Buddy” 
 Make groupness cheap and fast: leverage location windows (geofence) to form ad-hoc true-group moments—brief, cohesive sessions are preferable to big, loose “classes.”
 
 <html><body>
-<!--StartFragment--><h2 data-start="4635" data-end="4693">How these two papers jointly anchor our product choices</h2>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+<!--StartFragment--><html><head></head><body>
 Research claim | Our UI / flow decision
 -- | --
-Social support → ↑ enjoyment/energy → ↗ performance without more effort. PLOS | Lightweight social cues (presence, synchronized countdown, post-run “both done” card), no pressure metrics.
-Cohesive groups outperform standard classes; contact > no contact for adherence. pure-oai.bham.ac.uk | Default to 1:1 or micro-squads at a specific place/time; if no match, Ghost-Buddy provides contact-like support.
-Belonging & support > evaluation/competition for sustained engagement. PLOS | Suppress public leaderboards; show pace bands / availability windows only for fit & safety; keep sharing opt-in.
+Social support → ↑ enjoyment/energy → ↗ performance without more effort. (PLOS) | Lightweight social cues (presence, synchronized countdown, post-run “both done” card), no pressure metrics.
+Cohesive groups outperform standard classes; contact > no contact for adherence. | Default to 1:1 or micro-squads at a specific place/time; if no match, Ghost-Buddy provides contact-like support.
+Belonging & support > evaluation/competition for sustained engagement. (PLOS) | Suppress public leaderboards; show pace bands / availability windows only for fit & safety; keep sharing opt-in.
 
-</div></div><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
-</html>How these two papers jointly anchor our product choices
-Research claim	Our UI / flow decision
-Social support → ↑ enjoyment/energy → ↗ performance without more effort. 
-[PLOS](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable)
-	Lightweight social cues (presence, synchronized countdown, post-run “both done” card), no pressure metrics.
-Cohesive groups outperform standard classes; contact > no contact for adherence. 
-[pure-oai.bham.ac.uk](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/2920673/BurkeNtoumanisGroupIndividualApproach.pdf)
-	Default to 1:1 or micro-squads at a specific place/time; if no match, Ghost-Buddy provides contact-like support.
-Belonging & support > evaluation/competition for sustained engagement. 
-[PLOS](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable)
-	Suppress public leaderboards; show pace bands / availability windows only for fit & safety; keep sharing opt-in.
+</html>| Research claim                                                                            | Our UI / flow decision                                                                                                       |
+| ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Social support → ↑ enjoyment/energy → ↗ performance **without more effort**. ([[PLOS](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable)][1])  | **Lightweight social cues** (presence, synchronized countdown, post-run “both done” card), no pressure metrics.              |
+| **Cohesive groups** outperform standard classes; **contact** > no contact for adherence.  | Default to **1:1 or micro-squads** at a **specific place/time**; if no match, **Ghost-Buddy** provides contact-like support. |
+| Belonging & support > evaluation/competition for sustained engagement. ([[PLOS](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable)][1])        | Suppress public leaderboards; show **pace bands / availability windows** only for fit & safety; keep sharing **opt-in**.     |
+
+[1]: https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0256546&type=printable "Social reward and support effects on exercise experiences and performance: Evidence from parkrun"
 
 # User pain points (summary)
 
