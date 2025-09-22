@@ -1,0 +1,1 @@
+Running Buddy Matching App — help runners quickly find a compatible running partner nearby and actually stick to their runs.
