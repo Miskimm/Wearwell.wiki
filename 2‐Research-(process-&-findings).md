@@ -21,7 +21,7 @@ We distributed an online survey to understand how often people run, what distanc
   While some like the idea of small groups, most indicate they prefer to be matched with **just one buddy**. This supports our design decision to emphasize **1:1 matching first**, with group options as an extension.
 
 
-# Interviews (Toowong River Path & Campus Sports Hall)
+# Interviews (Toowong River Path & UQ Sports Hall)
 
 **Locations & participants**
 
@@ -47,15 +47,6 @@ We distributed an online survey to understand how often people run, what distanc
 4. *If you could find a buddy quickly, what info would you need to say “yes”? (pace band, start point, time window)*
 5. *How would you feel about seeing who’s “ready now” within 300–500 m?*
 6. *1:1 vs micro-group (2–3): which suits you here? Why?*
-
-
-**What we’ll code for (quick analysis tags)**
-
-* **Initiation triggers** (arriving at path/gym, after class/work).
-* **Barriers** (scheduling, safety, boredom, “no buddy”).
-* **Buddy preferences** (1:1 vs micro-group, info needs before agreeing).
-
-
 
 # Observation (Social Media Mining)
 
