@@ -29,12 +29,12 @@ Web Client (HTML/JS/React) → calculate cadence/score → Chart.js/Recharts
 
 ## 2) Hardware Data (what we send)
 
-From the schematic & block diagram:
+
 
 * **MAX30102**: heart rate (BPM), SpO₂ (optional for later).
 * **ADXL345**: acceleration (for future running dynamics); in v1 we derive **step cadence** from step counter deltas.
 * **DS18B20**: temperature (°C).
-* **GPS**: latitude/longitude (optional in early web view).
+* **GPS**: latitude/longitude.
 * **DS1302**: time base on device (we’ll primarily trust the **phone timestamp** on upload).
 * **HC-05**: transports newline-terminated text frames to the phone.
 
