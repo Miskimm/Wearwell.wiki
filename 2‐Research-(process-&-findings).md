@@ -1,24 +1,32 @@
-# Survey (ongoing; current n = \_\_\_)
+# Survey (ongoing; current n = 74, the first survey got 25 responses, the second survey got 49 responses)
 
 We distributed an online survey to understand how often people run, what distances they prefer, and what social/matching features would best support them. Below are the **key findings** emerging from the current responses:
 
 * **Running frequency & distance**:
   Most respondents fall into the **2–3 runs per week** range, with a typical distance of **0–5 km**. This shows that many runners are recreational rather than endurance-focused, which is the population our app is most relevant to.
+<img width="604" height="308" alt="截屏2025-09-23 上午12 59 44" src="https://github.com/user-attachments/assets/dd7bf50d-4f2b-4dc5-8345-30776afe84fc" />
 
 * **Distance suitability for matching**:
-  A clear majority consider **5 km a suitable distance** for matching purposes. This suggests that designing the app around a **default 5 km session** could appeal to the largest group of users.
+  According to the first image belows, most respondents(55.1%) would like to run 3-5 kilometer, moreover 8.2% respondents declear that they would run over 5 km and under 10km. This outcomes shows that over 60% respondents usually run around 5km. Moreover, the second image also shows that nearly 49% responses agree with that 5km could be suitable for the most people.
+<img width="593" height="288" alt="截屏2025-09-23 上午1 00 36" src="https://github.com/user-attachments/assets/6ec9501b-f2f1-4346-879f-ddfc2fee92ad" />
+<img width="602" height="343" alt="截屏2025-09-23 上午1 17 03" src="https://github.com/user-attachments/assets/4029a49e-b463-4784-a489-fdbfcca117f3" />
 
 * **Preferred pace levels**:
   Respondents most often chose **“intermediate” pace**, though some indicated a preference for beginners or advanced partners. Importantly, several selected **“no preference”**, showing there is value in offering **both flexible and filtered matching modes**.
+<img width="756" height="307" alt="截屏2025-09-23 上午1 17 24" src="https://github.com/user-attachments/assets/4944dfa5-1408-4b1b-bc07-0373cce2f8f2" />
 
 * **Automatic matching by pace**:
   Most respondents believe that **automatic pace-based matching would be helpful**, confirming that this should be a **core feature** of our prototype.
+<img width="616" height="321" alt="截屏2025-09-23 上午1 17 44" src="https://github.com/user-attachments/assets/2ee435e3-d66f-4c11-a4db-c52297e172c2" />
 
 * **Impact of lacking a buddy**:
   A majority report having **sometimes or often reduced running due to not having a partner**. This strongly validates our central problem statement: **running alone often leads to drop-off**.
+<img width="602" height="293" alt="截屏2025-09-23 上午1 18 19" src="https://github.com/user-attachments/assets/cf98a1a0-fec3-49b2-9ef1-f02b6c5962a3" />
+
 
 * **Preference for buddy vs. group**:
   While some like the idea of small groups, most indicate they prefer to be matched with **just one buddy**. This supports our design decision to emphasize **1:1 matching first**, with group options as an extension.
+<img width="744" height="290" alt="截屏2025-09-23 上午1 18 34" src="https://github.com/user-attachments/assets/8f08ebde-b246-49ca-a248-45937dc8b73f" />
 
 
 # Interviews (Toowong River Path & UQ Sports Hall)
