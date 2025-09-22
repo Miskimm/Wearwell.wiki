@@ -3,7 +3,7 @@
 We distributed an online survey to understand how often people run, what distances they prefer, and what social/matching features would best support them. Below are the **key findings** emerging from the current responses:
 
 * **Running frequency & distance**:
-  Most respondents fall into the **2–3 runs per week** range, with a typical distance of **3–5 km**. This shows that many runners are recreational rather than endurance-focused, which is the population our app is most relevant to.
+  Most respondents fall into the **2–3 runs per week** range, with a typical distance of **0–5 km**. This shows that many runners are recreational rather than endurance-focused, which is the population our app is most relevant to.
 
 * **Distance suitability for matching**:
   A clear majority consider **5 km a suitable distance** for matching purposes. This suggests that designing the app around a **default 5 km session** could appeal to the largest group of users.
