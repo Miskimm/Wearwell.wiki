@@ -1,7 +1,7 @@
 **Running Buddy Matching App** — help runners quickly find a compatible running partner nearby and actually stick to their runs.
 Below is a **numbered, bilingual outline** for the GitHub Wiki **Design Process Overview (≤1000 words + image captions)**. Use these headings directly in your page.
 
-**1.**
+## 1.Conference Poster & Promotional Material
 Poster：[Poster](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Poster.pdf)
 <img width="800" height="1500" alt="12301760962384_ pic_hd" src="https://github.com/user-attachments/assets/620f7116-2f4a-455f-83b4-5a560b247290" />
 
@@ -67,7 +67,7 @@ Based on these findings, we summarized three main design requirements:
 2. **Inspire persistence through shared goals and a sense of responsibility.**  
 3. **Provide social feedback and incentives to maintain long-term participation.**
 
-## Concept & Wireframes（key screens with rationale）
+## 5. Process: Concept & Wireframes
 
 ### F1. Login / Guest Entry
 <img width="440" height="1106" alt="home(2)" src="https://github.com/user-attachments/assets/5a7e5a7a-65ec-4f4d-81b3-ea0c14976938" />
