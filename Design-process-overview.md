@@ -51,7 +51,7 @@ These results suggest that **social support plays a key role** in maintaining ex
 Based on these insights, our design direction focused on **social connection and shared goals**. Thus, *Running Buddy* was developed as a social running platform where users can find nearby buddies, join community runs, and stay motivated through interaction and accountability.
 
 ---
-## Prototype & How to Use
+## 2. Prototype & How to Use
 
 ### Quick Start
 
@@ -86,7 +86,7 @@ Frames go over **HC-05 (Classic BT SPP)** → **Android Gateway** (parse, valida
 * **Context-aware & Location-aware:** ranking by **pace × time window × radius**; GPS discovery & meeting-point pickers; samples carry lat/lon.
 * **Transience & Privacy:** sessions auto-archive; public profile is minimal, while live sensor streams are limited to session members.
 
-### Limitations & Trade-offs
+## 7. Limitations & Trade-offs
 
 * **Android SPP gateway required;** browsers can’t access HC-05; extra app to maintain.
 * **Sensor simulator speeds demos,** but fidelity differs from real wearables; limits performance insights.
