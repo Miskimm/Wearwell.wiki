@@ -2,7 +2,7 @@
 
 ## 1.Conference Poster & Promotional Material
 Poster：[Poster](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Poster.pdf)
-<img width="800" height="1500" alt="12301760962384_ pic_hd" src="https://github.com/user-attachments/assets/620f7116-2f4a-455f-83b4-5a560b247290" />
+<img width="650" height="800" alt="12301760962384_ pic_hd" src="https://github.com/user-attachments/assets/620f7116-2f4a-455f-83b4-5a560b247290" />
 
 Information sheet：
 [Information sheet](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Information%20sheet.pdf)
