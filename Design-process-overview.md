@@ -184,3 +184,5 @@ These improvements have resulted in improved user understanding and efficiency, 
 
 - Burke, S. M., Carron, A. V., Eys, M. A., Ntoumanis, N., & Estabrooks, P. A. (2006). *Group versus individual approach: A meta-analysis of the effectiveness of interventions to promote physical activity.* *Health Psychology, 25*(2), 120–127.  
 
+- Preece, J., Rogers, Y., & Sharp, H. (2019). Interaction design: Beyond human–computer interaction (5th ed.). Hoboken, NJ: John Wiley & Sons.
+
