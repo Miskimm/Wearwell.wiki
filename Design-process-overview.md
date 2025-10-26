@@ -44,15 +44,6 @@ We through surveys, observation, our personal experience and experience to disco
 Frames go over **HC-05 (Classic BT SPP)** → **Android Gateway** (parse, validate, throttle ≈1 Hz, upload) → **Firebase** (Auth, Firestore, Hosting) → **Web Client** (HTML/JS/React; realtime subscription; cadence/effort scoring).
 *Why Android?* Browsers can’t speak Classic SPP; Android’s `BluetoothSocket` is stable and keeps the pipeline simple.
 
-### Social & Mobile in Action
-
-* **Awareness & Presence:** map avatars, online/waiting/active states, lobby **Ready**.
-* **Coordination & Collaboration:** invite → accept → schedule → shared goal; mirrored progress builds accountability.
-* **Activity Traces:** notifications, history, **shared completion card**.
-* **Sync/Async:** plan asynchronously; run in real time.
-* **Context-aware & Location-aware:** ranking by **pace × time window × radius**; GPS discovery & meeting-point pickers; samples carry lat/lon.
-* **Transience & Privacy:** sessions auto-archive; public profile is minimal, while live sensor streams are limited to session members.
-
 
 ## 3. Summary: Problem & Opportunity
 
@@ -96,7 +87,27 @@ Based on these findings, we summarized three main design requirements:
 ### F6. Your Shared Goal (Live Session)
 <img width="440" height="1106" alt="home" src="https://github.com/user-attachments/assets/ef8ceb44-9aec-45f0-a8f4-2eac73683697" />
 
-*Shared Goal makes collaboration tangible: twin avatars, one calorie target, and mirrored progress bars. Real-time charts show cadence and heart rate for presence and motivation. *
+*Shared Goal makes collaboration tangible: twin avatars, one calorie target, and mirrored progress bars. Real-time charts show cadence and heart rate for presence and motivation. * 
+
+## 6. Process: Social & Mobile Reflection
+#### Social
+
+* **Awareness & Presence:** map avatars + status (online, waiting, active), lobby *Ready* indicators.
+* **Coordination:** invite → accept → schedule (time/place/distance) → countdown; clear hand-offs.
+* **Collaboration:** shared calorie goal with mirrored progress bars and “Ready to run” handshake.
+* **Articulation work:** notifications & history log each step (propose/confirm/complete).
+* **Conversation/Interaction:** quick appointment inside notifications; accept/decline and fallback options.
+* **Activity traces & Learning:** shared completion card + profile history enable reflection and comparison.
+* **Sync/Async:** async planning, **sync** real-time run.
+
+#### Mobile / Contextual
+
+* **Context-aware ranking:** pace band × time window × location radius for recommendations.
+* **Location-specific/aware:** GPS map discovery, meeting-point pickers; samples stamped with lat/lon.
+* **Context-specific UI:** session view only during ACTIVE; lightweight shell outside runs.
+* **Context-diverse/independent:** runs with real wearable **or** simulator; graceful degrade if location denied.
+* **Transience:** ephemeral session docs auto-archive after completion.
+* **Public/Private:** public profile stats; sensor streams and session data restricted to members.
 
 
 ## 7. Limitations & Trade-offs
