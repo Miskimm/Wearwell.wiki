@@ -53,210 +53,47 @@ Based on these insights, our design direction focused on **social connection and
 
 # 1) Page Logic / Module Structure (Detailed)
 
-This section maps the **end-to-end prototype** to concrete modules and pages across the **Web PWA**, **Android Bluetooth gateway**, and the **STM32 simulator**.
+1) Page Logic / Module Structure
 
----
+Site map & primary user journey
 
-## A. Web PWA (folder: `Running Buddy HTML/`)
+login.html – Auth
 
-### A1. Routes / Pages
+Anonymous or email login → create minimal profile (pace band, rough level).
 
-1. **`login.html` — Auth & First-Run Setup**
+index.html – Home (Map)
 
-   * **Permissions:** prompts for *Location* after login (deferred ask).
-   * **Inputs:** email/anonymous login; optional basic profile (pace band, weekly frequency).
-   * **Transitions:** → `index.html` on success.
+Ask for Location permission → show nearby runners as avatars.
 
-2. **`index.html` — Home (Map + Discovery)**
+Header actions: Connect Wearable, Notifications, Profile.
 
-   * **Modules:**
+profile.html – Runner Profile
 
-     * **Map Panel** (nearby avatars; radius slider).
-     * **Context Chips** (time window, pace band).
-     * **Header Actions:** *Connect Wearable* (Web UI only), *Notifications*, *Profile*.
-   * **Data:** Firestore subscription to nearby users + recommended list.
-   * **Transitions:**
+Public stats: pace band, weekly frequency, recent runs, goals.
 
-     * Tap avatar → `profile.html?uid=...`
-     * Tap “Recommended” → `match.html?seed=reco`
+CTA: Start Match.
 
-3. **`profile.html` — Runner Profile**
+match.html – Matching & Invite
 
-   * **Sections:** overview (pace band, weekly frequency), recent runs, shared goals.
-   * **CTA:** **Start Match** (→ `match.html?targetUid=...`) or **Message/Back**.
-   * **Edge:** shows “last online / location approx.”
+Two entry modes: Pick from Map or Recommended (pace + distance + free time).
 
-4. **`match.html` — Matching & Invitation**
+Send invite → other side receives push in notifications.html.
 
-   * **Inputs:** target user, preferred pace band, distance (km), free time window.
-   * **Logic:** recommend score = *pace proximity* + *geo distance* + *time overlap*.
-   * **Actions:** **Invite** → writes a `pending` invite; the target gets a push entry in `notifications.html`.
-   * **Transitions:** on **Accept**, both users → `schedule.html?sid=...`.
+schedule.html – Session Setup
 
-5. **`schedule.html` — Session Setup**
+Both sides confirm time, place, planned distance.
 
-   * **Inputs (both sides):** exact **time**, **start location**, **planned distance**.
-   * **State:** shows “waiting list / lobby” until time; both clients confirm to **lock** the plan.
-   * **Transitions:** at start time, state machine flips to `READY` → redirects to `shared-goal.html?sid=...`.
+Enter waiting list (lobby) until start.
 
-6. **`shared-goal.html` — Synchronized Session**
+shared-goal.html – Synchronized Session
 
-   * **Session Script:** `READY → COUNTDOWN → ACTIVE → COMPLETE`.
-   * **Panels:**
+Countdown → running view with calorie target and tickers.
 
-     * **Live Stats** (HR, cadence, steps; Chart.js/Recharts).
-     * **Shared Goal** (calorie target & progress).
-     * **Peer Mirror** (partner’s progress summary).
-   * **Events:** device completion → mark `complete=true`; when both complete → show **Shared Completion Card**.
+Live charts via Chart.js/Recharts (cadence/HR).
 
-7. **`notifications.html` — Invites & Status**
+Completion
 
-   * **List:** pending invites, accepted sessions, schedule reminders.
-   * **Actions:** Accept/Decline → updates invite; *View Details* → `schedule.html` or `match.html`.
-
-8. **`demo.html` — Wearable Simulator (Web demo)**
-
-   * **Toggles:** start sensors, pick mock HR/steps curves, send frames.
-   * **Purpose:** lets us run the web client without real hardware.
-
-> **Shared assets**: `assets/`, `css/`, `js/`, `pwa_files/` (manifest/service worker).
-> **Startup helpers**: `start_pwa.sh` or any static server.
-
----
-
-### A2. Core JS Modules (typical responsibilities)
-
-* **Auth Module**: anonymous/email login; stores `uid`; manages token refresh.
-* **Geo/Context Module**: asks location, caches coordinates + time window, computes distance to peers.
-* **Match Engine**: computes recommendation score; filters by pace band & window.
-* **Session Store**: subscribes to `/sessions/{sid}` (state, start time, goal); emits UI events.
-* **Charts Module**: HR/cadence smoothing, segmentation, simple effort score.
-* **Notifications Client**: reads `/invites` & `/notifications` collections; updates badges.
-
----
-
-## B. Android Bluetooth App (folder: `Running Buddy bluetooth app/`)
-
-> Bridges **HC-05 (Classic BT SPP)** to the cloud; keeps the session resilient on mobile.
-
-### B1. App Modules (under `app/`)
-
-1. **BT Permission & Discovery**
-
-   * Requests Bluetooth + location (as required by Android).
-   * Cancels discovery before connecting (reduces RFCOMM failures).
-
-2. **Connection Manager**
-
-   * Opens `BluetoothSocket` with RFCOMM UUID `00001101-0000-1000-8000-00805F9B34FB`.
-   * Auto-reconnect on drop; exposes `Connected/Disconnected` state.
-
-3. **Stream Reader & Parser**
-
-   * Reads bytes, buffers, **splits by `\r\n`**, handles sticky/partial frames.
-   * Parses key–value pairs (`TS=...,BPM=...,STEPS=...`).
-   * **Throttle** to ~1 Hz for efficiency.
-
-4. **Auth & Identity**
-
-   * **Firebase Auth** (anonymous by default).
-   * `deviceId` set from HC-05 MAC suffix or app setting.
-
-5. **Uploader (Firestore)**
-
-   * Writes to `/users/{uid}/devices/{deviceId}/samples/{autoId}`
-   * Payload: `{ ts, bpm, steps, temp_c, lat, lon, raw }`
-   * **Offline cache** & retry via Firestore SDK.
-
-6. **Foreground Service** *(optional for demo)*
-
-   * Keeps stream active when app backgrounded; posts status notification.
-
-7. **Build & Tools**
-
-   * `build.gradle`, `gradle.properties`, wrappers; `build_and_install.bat` for Windows install.
-
----
-
-## C. STM32 Wearable Simulator (folder: `Running Buddy simulator/`)
-
-> Emulates an embedded node that packages sensor readings and streams **newline-terminated frames** to HC-05.
-
-### C1. Code Layers
-
-* **`CMSIS/`**: MCU core support.
-* **`Driver/`**: sensor drivers (MAX30102, ADXL345, DS18B20, GPS UART, DS1302 RTC).
-* **`Libraries/`**: shared HAL/utility.
-* **`System/`**: clock, IRQ, board init, serial config (9600–38400 bps).
-* **`User/`**: main loop, **frame builder**, TX over UART → HC-05.
-* **`Output/`**: build artifacts.
-
-### C2. Frame Format (v1)
-
-```
-TS=1737571200123,BPM=78,STEPS=2531,TEMP_C=36.6,LAT=-27.497,LON=153.013\r\n
-```
-
-* Flat, explicit, **1 line = 1 sample**, stream at **1–5 Hz**.
-
----
-
-## D. Cross-Module Data & States
-
-### D1. Collections / Documents (Firestore)
-
-* **Users**: `/users/{uid}` basic profile (pace band, frequency).
-* **Samples**: `/users/{uid}/devices/{deviceId}/samples/{autoId}` (Android writes).
-* **Invites**: `/invites/{inviteId}` `{ fromUid, toUid, status }`.
-* **Sessions**: `/sessions/{sid}` `{ members[], startAt, place, distance, state }`.
-
-  * **State machine**: `PENDING → READY → COUNTDOWN → ACTIVE → COMPLETE`.
-* **Notifications**: `/notifications/{uid}/{autoId}` lightweight events.
-
-### D2. Permission & First-Run Flow
-
-1. Login → request **Location** on `index.html`.
-2. (Optional) Connect wearable in web UI for demo; real data primarily via Android gateway.
-3. If invite received: `notifications.html` → accept → `schedule.html`.
-
----
-
-## E. Primary User Flows (end to end)
-
-1. **Discovery → Match**
-   `login` → `index` (allow location) → pick avatar / use **Recommended** → `profile` → **Start Match** → `match` → **Invite**.
-
-2. **Invite → Schedule → Run**
-   Target opens `notifications` → **Accept** → both to `schedule` (confirm time/place/distance) → **lobby** → `shared-goal` (countdown → active).
-
-3. **Run → Completion**
-   Android uploads live samples → Web charts update in real time → both **Complete** → shared completion card appears in `profile`/history.
-
----
-
-## F. Error / Edge States
-
-* **BT connect fail (Android):** retry with backoff, ensure discovery stopped, show reconnect toast.
-* **No GPS / Location denied (Web):** fall back to manual distance filter; recommendations degrade gracefully.
-* **Invite expired:** auto-close with reason; suggest sending a new invite.
-* **Asymmetric completion:** one side timed out → session marks “completed (peer pending)” and allows manual close.
-
----
-
-## G. “Where to look in the repo?”
-
-* **Web pages & UI logic:** `Running Buddy HTML/{*.html, js/, css/, assets/, pwa_files/}`
-* **Android gateway (HC-05 → Firebase):** `Running Buddy bluetooth app/app/`
-* **Embedded simulator (sensors → HC-05 frames):** `Running Buddy simulator/{Driver/, User/, System/}`
-* **Docs & artifacts:** root `README.md`, `Poster.pdf`, `Information sheet.pdf`, `Research paper/`, `Interview/`
-
----
-
-**Result:** The system ties **STM32 sensor frames** → **Android SPP gateway** → **Firebase realtime** → **Web PWA** that delivers **social matching** and **mobile, location-aware** shared runs, with clear page-level responsibilities and recoverable states.
-
-## 2) Technical Architecture
-
-### 2.1 System Overview (hardware → web)
+Each device posts completion event → app renders a shared completion card on both profiles.
 
 ```
 Sensors
