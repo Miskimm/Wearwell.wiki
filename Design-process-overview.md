@@ -37,6 +37,8 @@ dramatically, Therefore we plan to tag a label base on personal running rate whi
 ***
 
 **Hongbiao Ye**: led and collect ideas from teammates to make our survey (totally received 74 completed surveys), after collaborating with all team members to collect feedback, providing data for team members to analysis is there any issue? and how can we deal with these issues. Moreover, designing final confirmation page and link all the page smoothly and coordinating team's presentation.
+***
+
 ---
 
 # 1) Page Logic / Module Structure (Detailed)
@@ -272,6 +274,7 @@ Web Client (HTML/JS/React)
 ### 2.2 Hardware Data (what we send)
 
 **Sensors & roles**
+<img width="1269" height="597" alt="492351273-da35c7e7-7f0e-4f33-926b-10a349cb9e9d" src="https://github.com/user-attachments/assets/fcd6cbbe-1f36-4698-b99f-1cf421fc904e" />
 
 * **MAX30102**: heart rate (BPM); SpO₂ reserved for future builds.
 * **ADXL345**: acceleration; in v1 we derive **step cadence** from step counter deltas.
