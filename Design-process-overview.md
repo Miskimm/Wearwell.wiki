@@ -6,7 +6,8 @@ Poster：[Poster](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa
 
 Information sheet：
 [Information sheet](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Information%20sheet.pdf)
-![12581760975920_ pic](https://github.com/user-attachments/assets/7b1c1007-0a5e-4e59-9ce5-1b70dbb49138)
+![12581760975920_ pic](https://github.com/user-attachments/assets/dcedf5e0-a91c-4e7f-8596-28529a3fcfcc)
+
 
 
 ***
