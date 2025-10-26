@@ -78,9 +78,6 @@ Based on these insights, our design direction focused on **social connection and
 
    * Countdown → running view with **calorie target** and tickers.
    * Live charts via Chart.js/Recharts (cadence/HR).
-7. **Completion**
-
-   * Each device posts **completion event** → app renders a **shared completion card** on both profiles.
 
 ## 2) Technical Architecture
 
@@ -172,19 +169,6 @@ Guidelines: **flat & explicit**, one line = one sample, MCU can stream at **1–
   * **Effort score** combining HR zones + cadence stability (simple weighted model in v1).
 * **Charts**: **Chart.js/Recharts** for HR/cadence overlays and goal progress.
 * **Session script**: countdown → target calories → live ticker → completion event.
-
----
-
-### 2.5 Matching, Invites, and Sync
-
-* **Matching inputs**: pace band, distance willing to travel (map radius), and overlapping **free time window**.
-* **Recommendation** ranks candidates by **pace proximity + geographic distance + time overlap**.
-* **Invite flow**: creator sends invite → target receives **notification** → accept/decline → both move to `schedule.html`.
-* **Synchronization**: at session start, both clients subscribe to the same **session doc**; state machine broadcasts:
-
-  * `READY → COUNTDOWN → ACTIVE → COMPLETE`.
-* **Completion**: each side posts `complete=true` with final stats; serverless rule aggregates and emits the **shared completion card**.
-
 ---
 
 ### 3) How We Express **Social** & **Mobile**
