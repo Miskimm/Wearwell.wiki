@@ -118,7 +118,9 @@ Based on these findings, we summarized three main design requirements:
 * **Privacy minimization:** store coarse stats, not raw traces; reduces recommendation precision and analytics.
 * **Map visibility limited** to approximate location and session members; safer, but lowers discovery serendipity.
 
-## Team contribution
+## 8. Testing & Improvements
+
+## 9. Who Did What: Team contribution
 
 (Hongbiao Ye): Drafted the Team Charter and Overall Vision. Focused on project coordination, survey deployment, and presentation structure.
 
