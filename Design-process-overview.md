@@ -67,6 +67,36 @@ Based on these findings, we summarized three main design requirements:
 2. **Inspire persistence through shared goals and a sense of responsibility.**  
 3. **Provide social feedback and incentives to maintain long-term participation.**
 
+## Concept & Wireframes（key screens with rationale）
+
+### F1. Login / Guest Entry
+<img width="440" height="1106" alt="home(2)" src="https://github.com/user-attachments/assets/5a7e5a7a-65ec-4f4d-81b3-ea0c14976938" />
+
+*Minimal, high-contrast landing with **Login/Sign Up** and **Continue as Guest**. We reduce friction and privacy barriers, letting first-time users explore before committing. *
+
+### F2. Map / Discovery
+<img width="440" height="1106" alt="home(1)" src="https://github.com/user-attachments/assets/ca3c530a-0262-47b3-88bf-b99ff6416b20" />
+*Map-first discovery reflects running’s place-based nature. Avatars expose proximity and presence at a glance; filter controls keep cognitive load low. *
+
+### F3. Runner Profile
+<img width="440" height="1105" alt="Stitch Design" src="https://github.com/user-attachments/assets/c0b11c2f-965b-43d9-9b59-0de4ed24f36b" />
+
+*Profiles surface essential compatibility cues: pace band, weekly frequency, distance away, and recent activity. We keep details scannable to support quick decisions. *
+
+### F4. Schedule Run
+<img width="440" height="1105" alt="D_1" src="https://github.com/user-attachments/assets/126ed061-5917-4b31-a106-8bcb9286b558" />
+*Scheduling uses a single-page, step-by-step layout: pick date, time, and meeting location, then send one invitation. Pre-populated slots reduce negotiation loops. Clear affordances lower coordination cost and make commitments visible, moving pairs smoothly toward a shared countdown.*
+
+### F5. Run Scheduled (Confirmation)
+<img width="440" height="1105" alt="E_1" src="https://github.com/user-attachments/assets/fef4d08e-65b1-4bad-9d5d-7e6da4d65132" />
+
+
+*Confirmation centralizes the plan: partner, day, time, place, and distance.*
+
+### F6. Your Shared Goal (Live Session)
+<img width="440" height="1106" alt="home" src="https://github.com/user-attachments/assets/ef8ceb44-9aec-45f0-a8f4-2eac73683697" />
+
+*Shared Goal makes collaboration tangible: twin avatars, one calorie target, and mirrored progress bars. Real-time charts show cadence and heart rate for presence and motivation. *
 
 
 ## 7. Limitations & Trade-offs
