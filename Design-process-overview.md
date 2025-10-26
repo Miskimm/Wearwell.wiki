@@ -46,15 +46,11 @@ dramatically, Therefore we plan to tag a label base on personal running rate whi
 **Hongbiao Ye**: led and collect ideas from teammates to make our survey (totally received 74 completed surveys), after collaborating with all team members to collect feedback, providing data for team members to analysis is there any issue? and how can we deal with these issues. Moreover, designing final confirmation page and link all the page smoothly and coordinating team's presentation.
 ***
 
-## Research
 
-Our research aimed to understand why many people struggle to stick with their exercise routines. We conducted an online survey to understand people's running habits, preferred running distances, and factors influencing exercise consistency. A total of **74 valid responses** were collected across two rounds of surveys. The results showed that **55%** of participants typically run **3–5 kilometers**, while **72%** reported difficulty maintaining a regular exercise routine.
+## 3. Summary: Problem & Opportunity
 
-Of these, **49%** admitted to reducing their running mileage due to a lack of a running partner, while **61%** stated that having a running partner would help them maintain a more consistent running routine. Furthermore, the majority of respondents preferred **one-on-one matching (82%)** and supported **automatic matching based on pace and distance (89%)**, which directly influenced the design of our prototype.
+Many people are enthusiastic about exercising at first, but struggle to stick with it long-term. Research has found that the primary reason for motivation loss isn't a lack of interest, but a lack of social support. Existing fitness apps focus too much on self-tracking and goals, overlooking the importance of connection and encouragement. This led us to identify a new design opportunity: promoting exercise continuity through social interaction and shared goals. *Running Buddy* is dedicated to helping users connect with nearby runners, maintaining motivation and maintaining their habit through companionship.
 
-These results suggest that **social support plays a key role** in maintaining exercise motivation and behavior persistence. Previous studies have also shown that **group activities or social incentives** can significantly enhance exercise participation and positive experiences. For example, **Davis, MacCarron, and Cohen (2021)** found that people who exercised with others reported higher motivation and longer activity duration than those who exercised alone. Similarly, recent research on adolescent fitness behavior suggests that **peer support and resilience** can enhance persistence, especially among younger users.
-
-Based on these insights, our design direction focused on **social connection and shared goals**. Thus, *Running Buddy* was developed as a social running platform where users can find nearby buddies, join community runs, and stay motivated through interaction and accountability.
 
 ---
 ## 2. Prototype & How to Use
