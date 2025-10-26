@@ -187,23 +187,26 @@ Guidelines: **flat & explicit**, one line = one sample, MCU can stream at **1–
 
 ---
 
-## 3) How We Express **Social** & **Mobile**
+### 3) How We Express **Social** & **Mobile**
 
-### Social
+#### Social
 
-* **Partner discovery** on a **map** (avatars) encourages **serendipity** and local community.
-* **Mutual consent** via invitations (respectful social contract).
-* **Shared goals** (e.g., calorie target) and a **shared completion card** create **reciprocity** and lightweight celebration.
-* **Real-time co-presence** through mirrored charts and progress bars maintains **accountability** during the run.
-* **Profile transparency** (pace band, weekly frequency, goals) reduces mismatch and supports trust.
+* **Awareness & Presence:** map avatars + status (online, waiting, active), lobby *Ready* indicators.
+* **Coordination:** invite → accept → schedule (time/place/distance) → countdown; clear hand-offs.
+* **Collaboration:** shared calorie goal with mirrored progress bars and “Ready to run” handshake.
+* **Articulation work:** notifications & history log each step (propose/confirm/complete).
+* **Conversation/Interaction:** quick appointment inside notifications; accept/decline and fallback options.
+* **Activity traces & Learning:** shared completion card + profile history enable reflection and comparison.
+* **Sync/Async:** async planning, **sync** real-time run.
 
-### Mobile
+#### Mobile / Contextual
 
-* **Location permission** drives nearby discovery and context-aware matching.
-* **Edge link** via **Android + HC-05** bridges low-cost wearables and the web.
-* **Installable PWA**: quick access, works across devices, and supports offline caching for UI shells.
-* **Push-style notifications** (invite/accept/status) keep users in the loop.
-* **Responsive UI** for phones; sessions continue with screen locked or minimized thanks to Android gateway’s background retry and Firestore buffering.
+* **Context-aware ranking:** pace band × time window × location radius for recommendations.
+* **Location-specific/aware:** GPS map discovery, meeting-point pickers; samples stamped with lat/lon.
+* **Context-specific UI:** session view only during ACTIVE; lightweight shell outside runs.
+* **Context-diverse/independent:** runs with real wearable **or** simulator; graceful degrade if location denied.
+* **Transience:** ephemeral session docs auto-archive after completion.
+* **Public/Private:** public profile stats; sensor streams and session data restricted to members.
 
 ---
 
@@ -212,12 +215,6 @@ Guidelines: **flat & explicit**, one line = one sample, MCU can stream at **1–
 * HC-05 (Classic BT) requires the **Android gateway**; direct in-browser access is not possible.
 * Initial Firestore rules keep data scoped to each user/session; future work adds stronger sharing controls and GDPR-style data export.
 * SpO₂ and running-dynamics features are **scaffolded** in the data model but simplified in v1 visuals.
-
----
-
-### TL;DR
-
-A lightweight, **sensor → Android gateway → Firebase → React web** pipeline lets us iterate quickly on social matching and real-time shared goals, while still demonstrating a credible end-to-end system that merges **wearables**, **mobile context**, and **social motivation**.
 
 
 ## References
