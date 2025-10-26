@@ -49,12 +49,6 @@ dramatically, Therefore we plan to tag a label base on personal running rate whi
 **Hongbiao Ye**: led and collect ideas from teammates to make our survey (totally received 74 completed surveys), after collaborating with all team members to collect feedback, providing data for team members to analysis is there any issue? and how can we deal with these issues. Moreover, designing final confirmation page and link all the page smoothly and coordinating team's presentation.
 ***
 
-
-## 3. Summary: Problem & Opportunity
-
-Many people are enthusiastic about exercising at first, but struggle to stick with it long-term. Research has found that the primary reason for motivation loss isn't a lack of interest, but a lack of social support. Existing fitness apps focus too much on self-tracking and goals, overlooking the importance of connection and encouragement. This led us to identify a new design opportunity: promoting exercise continuity through social interaction and shared goals. *Running Buddy* is dedicated to helping users connect with nearby runners, maintaining motivation and maintaining their habit through companionship.
-
-
 ---
 ## 2. Prototype & How to Use
 
@@ -90,6 +84,13 @@ Frames go over **HC-05 (Classic BT SPP)** → **Android Gateway** (parse, valida
 * **Sync/Async:** plan asynchronously; run in real time.
 * **Context-aware & Location-aware:** ranking by **pace × time window × radius**; GPS discovery & meeting-point pickers; samples carry lat/lon.
 * **Transience & Privacy:** sessions auto-archive; public profile is minimal, while live sensor streams are limited to session members.
+
+
+## 3. Summary: Problem & Opportunity
+
+Many people are enthusiastic about exercising at first, but struggle to stick with it long-term. Research has found that the primary reason for motivation loss isn't a lack of interest, but a lack of social support. Existing fitness apps focus too much on self-tracking and goals, overlooking the importance of connection and encouragement. This led us to identify a new design opportunity: promoting exercise continuity through social interaction and shared goals. *Running Buddy* is dedicated to helping users connect with nearby runners, maintaining motivation and maintaining their habit through companionship.
+
+
 
 ## 7. Limitations & Trade-offs
 
