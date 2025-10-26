@@ -2,9 +2,10 @@
 Below is a **numbered, bilingual outline** for the GitHub Wiki **Design Process Overview (≤1000 words + image captions)**. Use these headings directly in your page.
 
 **1.poster：
-[Poster](Poster.pdf)
+![Poster](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Poster.pdf)
 Information sheet：
-[Information sheet](Information sheet.pdf)
+![Information sheet](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Information%20sheet.pdf)
+
 
 ***
 Our team has 5 memebers: Peilin Li, JingYing GU,Zhuoyang Pei, Zhuoding Liu and Hongbiao Ye
