@@ -50,155 +50,40 @@ These results suggest that **social support plays a key role** in maintaining ex
 Based on these insights, our design direction focused on **social connection and shared goals**. Thus, *Running Buddy* was developed as a social running platform where users can find nearby buddies, join community runs, and stay motivated through interaction and accountability.
 
 ---
+## Prototype & How to Use
 
-## 1) Page Logic / Module Structure
+### Quick Start
 
-**Site map & primary user journey**
+1. Open **`Running Buddy HTML`** with Live Server, or run `python -m http.server 8080`.
+2. Option A: open **`demo.html`** to simulate sensors.
+   Option B: pair the **Android Bluetooth app** with the wearable (turn on **Bluetooth** & **Location**).
+3. Visit **`login.html`** (anonymous OK) → allow **Location**.
 
-1. **`login.html` – Auth**
+### Core Pages & Flow
 
-   * Anonymous or email login → create minimal profile (pace band, rough level).
-2. **`index.html` – Home (Map)**
+* **`index.html` — Home (Map):** shows nearby runners as avatars; header has **Connect Wearable / Notifications / Profile**. Tap an avatar or use **Recommended**.
+* **`profile.html` — Runner Profile:** pace band, weekly frequency, goals → **Start Match**.
+* **`match.html` — Invite:** pick from Map or Recommended; send invite (peer sees it in **`notifications.html`**).
+* **`schedule.html` — Session Setup:** both confirm **time, place, distance** → enter lobby.
+* **`shared-goal.html` — Synchronized Session:** `COUNTDOWN → ACTIVE → COMPLETE` with a shared **calorie goal**; live **HR & cadence** charts (Chart.js/Recharts).
+* **`notifications.html` — Status:** accept/decline, reminders, updates.
 
-   * Ask for **Location** permission → show nearby runners as avatars.
-   * Header actions: *Connect Wearable*, *Notifications*, *Profile*.
-3. **`profile.html` – Runner Profile**
+### Under the Hood (brief)
+<img width="1269" height="597" alt="505700790-fcd6cbbe-1f36-4698-b99f-1cf421fc904e" src="https://github.com/user-attachments/assets/7eee27a5-221e-4c48-a235-03fb00618ebf" />
 
-   * Public stats: pace band, weekly frequency, recent runs, goals.
-   * CTA: **Start Match**.
-4. **`match.html` – Matching & Invite**
+**Sensors → Web:** MAX30102 (BPM/SpO₂*), ADXL345 (accel/steps), DS18B20 (°C), GPS, DS1302 (RTC) → MCU emits **newline frames (1–5 Hz)**, e.g.
+`TS=...,BPM=78,STEPS=2531,TEMP_C=36.6,LAT=-27.497,LON=153.013`
+Frames go over **HC-05 (Classic BT SPP)** → **Android Gateway** (parse, validate, throttle ≈1 Hz, upload) → **Firebase** (Auth, Firestore, Hosting) → **Web Client** (HTML/JS/React; realtime subscription; cadence/effort scoring).
+*Why Android?* Browsers can’t speak Classic SPP; Android’s `BluetoothSocket` is stable and keeps the pipeline simple.
 
-   * Two entry modes: **Pick from Map** or **Recommended** (pace + distance + free time).
-   * Send invite → other side receives **push** in `notifications.html`.
-5. **`schedule.html` – Session Setup**
+### Social & Mobile in Action
 
-   * Both sides confirm **time**, **place**, **planned distance**.
-   * Enter **waiting list** (lobby) until start.
-6. **`shared-goal.html` – Synchronized Session**
-
-   * Countdown → running view with **calorie target** and tickers.
-   * Live charts via Chart.js/Recharts (cadence/HR).
-
-## 2) Technical Architecture
-
-### 2.1 System Overview (hardware → web)
-```
-Sensors
-(MAX30102 HR/SpO2, DS18B20 Temp, ADXL345 Accel, GPS, DS1302 RTC)
-        ↓  MCU packages newline-delimited readings
-HC-05 (Classic BT SPP @ 9600–38400 bps)
-        ↓  RFCOMM byte stream
-Android Gateway App
-   parse → validate → throttle → upload
-        ↓  Auth + HTTPS
-Firebase (Auth, Firestore, Hosting)
-        ↓  realtime subscription
-Web Client (HTML/JS/React)
-   cadence/score → Chart.js/Recharts
-```
-
-**Why this route**
-
-* **HC-05 is Classic BT (SPP), not BLE** → browsers can’t talk to it directly.
-* **Android** already supports stable SPP via `BluetoothSocket` → we add a thin **gateway** that uploads to cloud.
-* **Web** (React) does **lightweight processing** (smoothing/segmentation/scoring) for fast iteration and easier A/B changes.
-
----
-
-### 2.2 Hardware Data (what we send)
-
-**Sensors & roles**
-<img width="1269" height="597" alt="492351273-da35c7e7-7f0e-4f33-926b-10a349cb9e9d" src="https://github.com/user-attachments/assets/fcd6cbbe-1f36-4698-b99f-1cf421fc904e" />
-
-* **MAX30102**: heart rate (BPM); SpO₂ reserved for future builds.
-* **ADXL345**: acceleration; in v1 we derive **step cadence** from step counter deltas.
-* **DS18B20**: temperature (°C).
-* **GPS**: latitude/longitude (context for matching + map).
-* **DS1302**: on-device time base (primary timestamp is the phone on upload).
-* **HC-05**: transports **newline-terminated** text frames to the phone.
-
-**Frame design (v1; newline `\r\n`)**
-
-```
-TS=1737571200123,BPM=78,STEPS=2531,TEMP_C=36.6,LAT=-27.497,LON=153.013\r\n
-```
-
-Guidelines: **flat & explicit**, one line = one sample, MCU can stream at **1–5 Hz**.
-
----
-
-### 2.3 Android Gateway (what the app does)
-
-**Responsibilities**
-
-* Connect to HC-05 using `BluetoothSocket` (RFCOMM, UUID `00001101-0000-1000-8000-00805F9B34FB`).
-* Read byte stream → buffer → **split by `\r\n`** (handles sticky/partial packets).
-* **Parse → validate → throttle** (e.g., 1 point/sec) to reduce writes and cost.
-* Upload to **Firebase Firestore** with `userId` / `deviceId`.
-* Resilience: cancel discovery before connect, auto-reconnect, and rely on **Firestore SDK local cache & retry**.
-
-**Auth & identity**
-
-* Start with **Anonymous Auth** (zero friction).
-* `deviceId` = HC-05 MAC suffix or configured label.
-
-**Firestore document (Android writes)**
-
-```
-/users/{uid}/devices/{deviceId}/samples/{autoId}
-{
-  ts: 1737571200123,        // phone timestamp (ms)
-  bpm: 78,
-  steps: 2531,
-  temp_c: 36.6,
-  lat: -27.497,             // optional in early tests
-  lon: 153.013,             // optional in early tests
-  raw: "TS=...,BPM=...,STEPS=..."  // debug-friendly
-}
-```
-
----
-
-### 2.4 Web Client (processing & UI)
-
-* **Stack**: HTML/JS/React (hosted on Firebase Hosting).
-* **Realtime**: subscribe to Firestore documents for the current session.
-* **Derived metrics**:
-
-  * **Cadence** from step deltas and timestamps.
-  * **Effort score** combining HR zones + cadence stability (simple weighted model in v1).
-* **Charts**: **Chart.js/Recharts** for HR/cadence overlays and goal progress.
-* **Session script**: countdown → target calories → live ticker → completion event.
----
-
-### 3) How We Express **Social** & **Mobile**
-
-#### Social
-
-* **Awareness & Presence:** map avatars + status (online, waiting, active), lobby *Ready* indicators.
-* **Coordination:** invite → accept → schedule (time/place/distance) → countdown; clear hand-offs.
-* **Collaboration:** shared calorie goal with mirrored progress bars and “Ready to run” handshake.
-* **Articulation work:** notifications & history log each step (propose/confirm/complete).
-* **Conversation/Interaction:** quick appointment inside notifications; accept/decline and fallback options.
-* **Activity traces & Learning:** shared completion card + profile history enable reflection and comparison.
-* **Sync/Async:** async planning, **sync** real-time run.
-
-#### Mobile / Contextual
-
-* **Context-aware ranking:** pace band × time window × location radius for recommendations.
-* **Location-specific/aware:** GPS map discovery, meeting-point pickers; samples stamped with lat/lon.
-* **Context-specific UI:** session view only during ACTIVE; lightweight shell outside runs.
-* **Context-diverse/independent:** runs with real wearable **or** simulator; graceful degrade if location denied.
-* **Transience:** ephemeral session docs auto-archive after completion.
-* **Public/Private:** public profile stats; sensor streams and session data restricted to members.
-
----
-
-## Notes & Limitations (for transparency)
-
-* HC-05 (Classic BT) requires the **Android gateway**; direct in-browser access is not possible.
-* Initial Firestore rules keep data scoped to each user/session; future work adds stronger sharing controls and GDPR-style data export.
-* SpO₂ and running-dynamics features are **scaffolded** in the data model but simplified in v1 visuals.
+* **Awareness & Presence:** map avatars, online/waiting/active states, lobby **Ready**.
+* **Coordination & Collaboration:** invite → accept → schedule → shared goal; mirrored progress builds accountability.
+* **Activity Traces:** notifications, history, **shared completion card**.
+* **Sync/Async:** plan asynchronously; run in real time.
+* **Context-aware & Location-aware:** ranking by **pace × time window × radius**; GPS discovery & meeting-point pickers; samples carry lat/lon.
+* **Transience & Privacy:** sessions auto-archive; public profile is minimal, while live sensor streams are limited to session members.
 
 
 ## References
