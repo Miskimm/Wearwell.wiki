@@ -37,7 +37,7 @@ We through surveys, observation, our personal experience and experience to disco
 * **`notifications.html` — Status:** accept/decline, reminders, updates.
 
 ### Under the Hood (brief)
-<img width="400" height="650" alt="505700790-fcd6cbbe-1f36-4698-b99f-1cf421fc904e" src="https://github.com/user-attachments/assets/7eee27a5-221e-4c48-a235-03fb00618ebf" />
+<img width="300" height="450" alt="505700790-fcd6cbbe-1f36-4698-b99f-1cf421fc904e" src="https://github.com/user-attachments/assets/7eee27a5-221e-4c48-a235-03fb00618ebf" />
 
 **Sensors → Web:** MAX30102 (BPM/SpO₂*), ADXL345 (accel/steps), DS18B20 (°C), GPS, DS1302 (RTC) → MCU emits **newline frames (1–5 Hz)**, e.g.
 `TS=...,BPM=78,STEPS=2531,TEMP_C=36.6,LAT=-27.497,LON=153.013`
@@ -75,7 +75,7 @@ Based on these findings, we summarized three main design requirements:
 *Profiles surface essential compatibility cues: pace band, weekly frequency, distance away, and recent activity. We keep details scannable to support quick decisions. *
 
 ### F4. Schedule Run
-<img width="440" height="1105" alt="D_1" src="https://github.com/user-attachments/assets/126ed061-5917-4b31-a106-8bcb9286b558" />
+<img width="300" height="450" alt="D_1" src="https://github.com/user-attachments/assets/126ed061-5917-4b31-a106-8bcb9286b558" />
 *Scheduling uses a single-page, step-by-step layout: pick date, time, and meeting location, then send one invitation. Pre-populated slots reduce negotiation loops. Clear affordances lower coordination cost and make commitments visible, moving pairs smoothly toward a shared countdown.*
 
 ### F5. Run Scheduled (Confirmation)
