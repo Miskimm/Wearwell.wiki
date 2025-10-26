@@ -131,11 +131,11 @@ After the prototype was completed, we conducted user usability testing to valida
 2. Invitation and Preparation: We explained the app's goals, testing process, and ethical considerations to participants and obtained their informed consent.
 3. Test Task Setup: We prepared three core tasks for each participant:
 
-Setting their running level and frequency;
+   Setting their running level and frequency;
 
-Matching and selecting a suitable running partner;
+   Matching and selecting a suitable running partner;
 
-Initiating a running request and confirming the time.
+   Initiating a running request and confirming the time.
 
 The entire testing process lasted approximately 5–10 minutes, with researchers observing and recording any operational difficulties and feedback.
 
