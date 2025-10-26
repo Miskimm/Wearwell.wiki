@@ -1,6 +1,11 @@
 **Running Buddy Matching App** — help runners quickly find a compatible running partner nearby and actually stick to their runs.
 Below is a **numbered, bilingual outline** for the GitHub Wiki **Design Process Overview (≤1000 words + image captions)**. Use these headings directly in your page.
 
+**1.poster：
+[Poster](Poster.pdf)
+Information sheet：
+[Information sheet](Information sheet.pdf)
+
 ***
 Our team has 5 memebers: Peilin Li, JingYing GU,Zhuoyang Pei, Zhuoding Liu and Hongbiao Ye
 
