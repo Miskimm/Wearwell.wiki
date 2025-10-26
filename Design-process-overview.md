@@ -29,25 +29,6 @@ We through surveys, observation, our personal experience and experience to disco
 
 (Peilin Li): Taking over to research method based on the couse slide, and clearly define our discovery object and expected delivery.
 At last, in charge of summarying our project proceed at the end of persentation.
-***
-**WEEK 9 PRESENTATION**
-
-***
-**Peilin Li**:Focusing on login page and homepage, combining the surveys to design a map which can display the location of nearby runners.
-***
-
-**JingYing Gu**: In charge of Runner list page. According to our survey, we discover that individuals' running level are different 
-dramatically, Therefore we plan to tag a label base on personal running rate which is convenient for users to match various level runners they want.
-***
-
-**Zhuoyang pei**: Focus on running detail page. Designing personal detail for each users which demostrate users' running speed rate and running frequency for other users to provide a clear personal profile for other users. Further more, peiyang also concentrated to physical technologies and planning to use integrating microcontroller and various sensors to achieve the feature like real-time location and nearby users matching.
-***
-
-**Zhuoding Liu**: In charge of running schedual page, desgining time picker, location selector for users to set up their running schedual with their running buddys.
-***
-
-**Hongbiao Ye**: led and collect ideas from teammates to make our survey (totally received 74 completed surveys), after collaborating with all team members to collect feedback, providing data for team members to analysis is there any issue? and how can we deal with these issues. Moreover, designing final confirmation page and link all the page smoothly and coordinating team's presentation.
-***
 
 ---
 ## 2. Prototype & How to Use
