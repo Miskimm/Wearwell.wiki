@@ -17,19 +17,6 @@ We through surveys, observation, our personal experience and experience to disco
 [Survey 1](https://docs.google.com/forms/d/e/1FAIpQLSdkv3I6Mkx42tUR74EQAJNtOem5tylKSvO2LjmjiF7Bk0UrHA/viewform)
 [Survey 2](https://docs.google.com/forms/d/e/1FAIpQLSckEEyK6J2TjCyUAZEo58n3b8iEA69hy7Y1mA3ktKIkEDcJew/viewform)
 
-**In the early Proposal Phase**, we defined our project scope, team charter, and respective strengths:
-
-(Hongbiao Ye): Introduced the overall vision, objectives and collecting each members' ambitions and weekness, drafted the team charter, and emphasizing the aim of improving exercise motivation through social support.
-
-(Zhuoyang Pei): Focused on the technical aspects, considering the use of microcontrollers and sensor technology to achieve our feature with mobile and social technologies.
-
-(Zhuoding Liu): Outlined the opportunities for scheduling design, focusing on how to coordinate time and location between users in a simple, low-friction way.
-
-(Jingying Gu): Targeting our target users and analysis their habbit, need and even value, and considering our project in various scenarios. 
-
-(Peilin Li): Taking over to research method based on the couse slide, and clearly define our discovery object and expected delivery.
-At last, in charge of summarying our project proceed at the end of persentation.
-
 ---
 ## 2. Prototype & How to Use
 
@@ -90,6 +77,17 @@ Based on these findings, we summarized three main design requirements:
 * **Privacy minimization:** store coarse stats, not raw traces; reduces recommendation precision and analytics.
 * **Map visibility limited** to approximate location and session members; safer, but lowers discovery serendipity.
 
+## Team contribution
+
+(Hongbiao Ye): Drafted the Team Charter and Overall Vision. Focused on project coordination, survey deployment, and presentation structure.
+
+(Zhuoyang Pei): Concentrated on the Technical Feasibility and Prototype Development. Investigated the use of microcontrollers and sensors for real-time location and matching features.
+
+(Zhuoding Liu): Focused on Scheduling Design and User Testing. Outlined opportunities for a low-friction time and location coordination system.
+
+(Jingying Gu):Led Target User Analysis and Design Requirements. Explored user habits, needs, and the application of user-level tagging for better matching.
+
+(Peilin Li): Defined the Research Methodology and Discovery Objectives. Focused on the map and homepage design, displaying nearby runner locations.
 
 
 ## References
