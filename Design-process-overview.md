@@ -392,3 +392,10 @@ Guidelines: **flat & explicit**, one line = one sample, MCU can stream at **1–
 
 A lightweight, **sensor → Android gateway → Firebase → React web** pipeline lets us iterate quickly on social matching and real-time shared goals, while still demonstrating a credible end-to-end system that merges **wearables**, **mobile context**, and **social motivation**.
 
+## References  
+
+Davis, O., MacCarron, P., & Cohen, S. (2021). *Social support and shared experiences in physical activity: Enhancing motivation and participation.* PLOS ONE, 16(4), e0250412. https://doi.org/10.1371/journal.pone.0250412  
+
+Burke, S. M., Carron, A. V., Eys, M. A., Ntoumanis, N., & Estabrooks, P. A. (2006). *Group versus individual approaches to promoting physical activity: A meta-analysis.* Health Psychology, 25(2), 120–127. https://doi.org/10.1037/0278-6133.25.2.120  
+
+Li, J., Wang, X., & Zhang, Y. (2023). *Exploring the structural links between peer support, psychological resilience, and exercise adherence in adolescents: A multigroup model across gender and educational stages.* Frontiers in Psychology, 14, 1109347. https://doi.org/10.3389/fpsyg.2023.1109347
