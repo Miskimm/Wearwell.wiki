@@ -51,49 +51,36 @@ Based on these insights, our design direction focused on **social connection and
 
 ---
 
-# 1) Page Logic / Module Structure (Detailed)
+## 1) Page Logic / Module Structure
 
-1) Page Logic / Module Structure
+**Site map & primary user journey**
 
-Site map & primary user journey
+1. **`login.html` – Auth**
 
-login.html – Auth
+   * Anonymous or email login → create minimal profile (pace band, rough level).
+2. **`index.html` – Home (Map)**
 
-Anonymous or email login → create minimal profile (pace band, rough level).
+   * Ask for **Location** permission → show nearby runners as avatars.
+   * Header actions: *Connect Wearable*, *Notifications*, *Profile*.
+3. **`profile.html` – Runner Profile**
 
-index.html – Home (Map)
+   * Public stats: pace band, weekly frequency, recent runs, goals.
+   * CTA: **Start Match**.
+4. **`match.html` – Matching & Invite**
 
-Ask for Location permission → show nearby runners as avatars.
+   * Two entry modes: **Pick from Map** or **Recommended** (pace + distance + free time).
+   * Send invite → other side receives **push** in `notifications.html`.
+5. **`schedule.html` – Session Setup**
 
-Header actions: Connect Wearable, Notifications, Profile.
+   * Both sides confirm **time**, **place**, **planned distance**.
+   * Enter **waiting list** (lobby) until start.
+6. **`shared-goal.html` – Synchronized Session**
 
-profile.html – Runner Profile
+   * Countdown → running view with **calorie target** and tickers.
+   * Live charts via Chart.js/Recharts (cadence/HR).
+7. **Completion**
 
-Public stats: pace band, weekly frequency, recent runs, goals.
-
-CTA: Start Match.
-
-match.html – Matching & Invite
-
-Two entry modes: Pick from Map or Recommended (pace + distance + free time).
-
-Send invite → other side receives push in notifications.html.
-
-schedule.html – Session Setup
-
-Both sides confirm time, place, planned distance.
-
-Enter waiting list (lobby) until start.
-
-shared-goal.html – Synchronized Session
-
-Countdown → running view with calorie target and tickers.
-
-Live charts via Chart.js/Recharts (cadence/HR).
-
-Completion
-
-Each device posts completion event → app renders a shared completion card on both profiles.
+   * Each device posts **completion event** → app renders a **shared completion card** on both profiles.
 
 ```
 Sensors
