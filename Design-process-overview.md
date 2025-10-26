@@ -85,6 +85,15 @@ Frames go over **HC-05 (Classic BT SPP)** → **Android Gateway** (parse, valida
 * **Context-aware & Location-aware:** ranking by **pace × time window × radius**; GPS discovery & meeting-point pickers; samples carry lat/lon.
 * **Transience & Privacy:** sessions auto-archive; public profile is minimal, while live sensor streams are limited to session members.
 
+### Limitations & Trade-offs
+
+* **Android SPP gateway required;** browsers can’t access HC-05; extra app to maintain.
+* **Sensor simulator speeds demos,** but fidelity differs from real wearables; limits performance insights.
+* **Continuous Bluetooth + GPS drain battery;** cadence/HR smoothing trades accuracy for responsiveness.
+* **Privacy minimization:** store coarse stats, not raw traces; reduces recommendation precision and analytics.
+* **Map visibility limited** to approximate location and session members; safer, but lowers discovery serendipity.
+
+
 
 ## References
 
