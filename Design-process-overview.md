@@ -166,15 +166,15 @@ These improvements have resulted in improved user understanding and efficiency, 
 
 ## 9. Who Did What: Team contribution
 
-(Hongbiao Ye): Drafted the Team Charter and Overall Vision. Focused on project coordination, survey deployment, and presentation structure.
+(Hongbiao Ye): Drafted the Team Charter and Overall Vision. Focused on project&presentation coordination, survey making, and in charge of 'Fional confirmation'&'profile' page in our app.
 
-(Zhuoyang Pei): Concentrated on the Technical Feasibility and Prototype Development. Investigated the use of microcontrollers and sensors for real-time location and matching features.
+(Zhuoyang Pei):  Focused on the Technical solutions(Bluetooth connector and real time tracking device) and Prototype Development. Explored the use of microcontrollers and sensors for real-time location. 
 
-(Zhuoding Liu): Focused on Scheduling Design and User Testing. Outlined opportunities for a low-friction time and location coordination system.
+(Zhuoding Liu): Focused on Scheduling Design(Schedule page in our app) and Users’ Testing. Analysed Feedback from users‘ testing and try to explore opportunities to develop our app.
 
-(Jingying Gu):Led Target User Analysis and Design Requirements. Explored user habits, needs, and the application of user-level tagging for better matching.
+(Jingying Gu): Focused on design requirement and In charge of visual design（poster layout）and interface design for our app, worked on Runner list in our app.
 
-(Peilin Li): Defined the Research Methodology and Discovery Objectives. Focused on the map and homepage design, displaying nearby runner locations.
+(Peilin Li): Analysed the result of our surveys, explored the need of design and was in charge of on the 'homepage' and 'login' page，which are the foundation of our app.
 
 
 ## References
