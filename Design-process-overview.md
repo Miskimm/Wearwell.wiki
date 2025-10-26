@@ -143,15 +143,15 @@ The entire testing process lasted approximately 5–10 minutes, with researchers
 
 Through observation and interviews, we identified five key issues:
 
-Users had a unclear understanding of the difference between "level" and "pace";
+1. Users had a unclear understanding of the difference between "level" and "pace";
 
-Lack of content for sending quick chats;
+2. Lack of content for sending quick chats;
 
-The chat screen had many steps;
+3. The chat screen had many steps;
 
-There are certain problems with privacy settings, as users do not want their real-time location to be accessed by strangers around them.
+4. There are certain problems with privacy settings, as users do not want their real-time location to be accessed by strangers around them.
 
-The visual hierarchy on the run log screen was somewhat confusing.
+5. The visual hierarchy on the run log screen was somewhat confusing.
 
 ### Improvements
 
