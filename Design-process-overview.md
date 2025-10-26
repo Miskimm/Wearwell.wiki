@@ -392,4 +392,9 @@ Guidelines: **flat & explicit**, one line = one sample, MCU can stream at **1–
 
 A lightweight, **sensor → Android gateway → Firebase → React web** pipeline lets us iterate quickly on social matching and real-time shared goals, while still demonstrating a credible end-to-end system that merges **wearables**, **mobile context**, and **social motivation**.
 
+##references
+
+- Li, M., Huang, Y., & Sun, M. (2025). *Exploring the structural links between peer support, psychological resilience, and exercise adherence in adolescents: A multigroup model across gender and educational stages.* *BMC Public Health, 25*, 2300.  
+
+- Burke, S. M., Carron, A. V., Eys, M. A., Ntoumanis, N., & Estabrooks, P. A. (2006). *Group versus individual approach: A meta-analysis of the effectiveness of interventions to promote physical activity.* *Health Psychology, 25*(2), 120–127.  
 
