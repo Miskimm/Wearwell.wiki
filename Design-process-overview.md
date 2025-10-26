@@ -3,8 +3,11 @@ Below is a **numbered, bilingual outline** for the GitHub Wiki **Design Process 
 
 **1.
 Poster：[Poster](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Poster.pdf)
+<img width="5125" height="7195" alt="12301760962384_ pic_hd" src="https://github.com/user-attachments/assets/620f7116-2f4a-455f-83b4-5a560b247290" />
+
 Information sheet：
 [Information sheet](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Information%20sheet.pdf)
+![12581760975920_ pic](https://github.com/user-attachments/assets/7b1c1007-0a5e-4e59-9ce5-1b70dbb49138)
 
 
 ***
