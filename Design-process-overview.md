@@ -120,6 +120,47 @@ Based on these findings, we summarized three main design requirements:
 
 ## 8. Testing & Improvements
 
+### Testing Process
+After the prototype was completed, we conducted user usability testing to validate Running Buddy's core functionality and interaction logic. The testing process consisted of three phases:
+
+1. Participant Search: We screened 3–5 participants with diverse running habits through campus social groups to ensure a diverse sample.
+2. Invitation and Preparation: We explained the app's goals, testing process, and ethical considerations to participants and obtained their informed consent.
+3. Test Task Setup: We prepared three core tasks for each participant:
+
+Setting their running level and frequency;
+
+Matching and selecting a suitable running partner;
+
+Initiating a running request and confirming the time.
+
+The entire testing process lasted approximately 5–10 minutes, with researchers observing and recording any operational difficulties and feedback.
+
+### Key Findings
+
+Through observation and interviews, we identified five key issues:
+
+Users had a unclear understanding of the difference between "level" and "pace";
+
+Lack of content for sending quick chats;
+
+The chat screen had many steps;
+
+There are certain problems with privacy settings, as users do not want their real-time location to be accessed by strangers around them.
+
+The visual hierarchy on the run log screen was somewhat confusing.
+
+### Improvements
+
+In subsequent iterations, we optimized three core issues:
+
+Level Description Cards: Added example level descriptions to the settings interface to help users quickly determine their own level or find users of similar skill levels.
+
+Location Privacy Settings: Users can set their location to the vicinity of their running location. Users can also disable real-time location tracking to protect their privacy.
+
+Chat Quick Access: Allows users to insert "frequently used times and routes" with one click, significantly reducing the number of confirmation rounds.
+
+These improvements have resulted in improved user understanding and efficiency, as reported in post-test feedback. We will continue to focus on resolving remaining issues and improving the long-term user experience.
+
 ## 9. Who Did What: Team contribution
 
 (Hongbiao Ye): Drafted the Team Charter and Overall Vision. Focused on project coordination, survey deployment, and presentation structure.
