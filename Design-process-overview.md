@@ -90,6 +90,15 @@ Frames go over **HC-05 (Classic BT SPP)** → **Android Gateway** (parse, valida
 
 Many people are enthusiastic about exercising at first, but struggle to stick with it long-term. Research has found that the primary reason for motivation loss isn't a lack of interest, but a lack of social support. Existing fitness apps focus too much on self-tracking and goals, overlooking the importance of connection and encouragement. This led us to identify a new design opportunity: promoting exercise continuity through social interaction and shared goals. *Running Buddy* is dedicated to helping users connect with nearby runners, maintaining motivation and maintaining their habit through companionship.
 
+## 4. Process: Research & Requirements
+
+Our research identified key social factors that influence exercise persistence. Among the respondents, 49% admitted to running less due to a lack of running partners, while 61% said having a partner helped them maintain regular exercise. Most preferred one-on-one matching (82%), reflecting a need for personalized social interaction. Previous research has also confirmed this: Davis, MacCarron, and Cohen (2021) found that people who exercise with others have higher motivation and longer activity time; research on adolescents also indicates that peer support and psychological resilience can enhance exercise persistence.  
+
+Based on these findings, we summarized three main design requirements:  
+1. **Help users easily find suitable running partners.**  
+2. **Inspire persistence through shared goals and a sense of responsibility.**  
+3. **Provide social feedback and incentives to maintain long-term participation.**
+
 
 
 ## 7. Limitations & Trade-offs
