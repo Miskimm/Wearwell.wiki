@@ -1,4 +1,3 @@
-# Functional Prototype Development Direction
 > **Goal:** Ship a working, end-to-end **functional prototype** that streams real-world data from our wearable hardware to a **web dashboard** with **real-time charts**.
 > **Route:** **Android as gateway → Firebase cloud → Browser (web) with in-browser processing & charts.**
 
