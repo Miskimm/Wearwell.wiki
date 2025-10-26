@@ -7,7 +7,7 @@ Poster：
 
 Information sheet：
 [Information sheet](https://github.com/Miskimm/Wearwell/blob/9ad6a8e79c91b53e997fa8ac7430b37a5c3ec04f/Information%20sheet.pdf)
-<img width="300" height="500" alt="12301760962384_ pic_hd" src="https://github.com/user-attachments/assets/dcedf5e0-a91c-4e7f-8596-28529a3fcfcc" />
+<img width="400" height="600" alt="12301760962384_ pic_hd" src="https://github.com/user-attachments/assets/dcedf5e0-a91c-4e7f-8596-28529a3fcfcc" />
 
 
 ***
