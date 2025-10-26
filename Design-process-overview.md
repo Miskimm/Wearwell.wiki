@@ -120,6 +120,10 @@ Based on these findings, we summarized three main design requirements:
 
 ## 8. Testing & Improvements
 
+### Method Citation
+
+The testing process followed a task-based usability testing and semi-structured interview method, adapted from Preece, Rogers & Sharp (2019) Interaction Design: Beyond Human-Computer Interaction. This approach was chosen because it allows observation of both user behavior and subjective experience, providing comprehensive insights for iterative improvement.
+
 ### Testing Process
 After the prototype was completed, we conducted user usability testing to validate Running Buddy's core functionality and interaction logic. The testing process consisted of three phases:
 
