@@ -83,6 +83,11 @@ Based on these insights, our design direction focused on **social connection and
    * Each device posts **completion event** → app renders a **shared completion card** on both profiles.
 
 ```
+---
+
+## 2) Technical Architecture
+
+### 2.1 System Overview (hardware → web)
 Sensors
 (MAX30102 HR/SpO2, DS18B20 Temp, ADXL345 Accel, GPS, DS1302 RTC)
         ↓  MCU packages newline-delimited readings
