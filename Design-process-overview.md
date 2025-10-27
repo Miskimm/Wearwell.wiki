@@ -28,14 +28,7 @@ We through surveys, observation, our personal experience and experience to disco
 3. Visit **`login.html`** (anonymous OK) → allow **Location**.
 
 ### Core Pages & Flow
-
-* **`index.html` — Home (Map):** shows nearby runners as avatars; header has **Connect Wearable / Notifications / Profile**. Tap an avatar or use **Recommended**.
-* **`profile.html` — Runner Profile:** pace band, weekly frequency, goals → **Start Match**.
-* **`match.html` — Invite:** pick from Map or Recommended; send invite (peer sees it in **`notifications.html`**).
-* **`schedule.html` — Session Setup:** both confirm **time, place, distance** → enter lobby.
-* **`shared-goal.html` — Synchronized Session:** `COUNTDOWN → ACTIVE → COMPLETE` with a shared **calorie goal**; live **HR & cadence** charts (Chart.js/Recharts).
-* **`notifications.html` — Status:** accept/decline, reminders, updates.
-
+[Detail can see Readme File](https://github.com/Miskimm/Wearwell/blob/1361ebf56353a616bfa0e2d65f11ce3f51afe3c8/README.md)
 ### Under the Hood (brief)
 <img width="300" height="450" alt="505700790-fcd6cbbe-1f36-4698-b99f-1cf421fc904e" src="https://github.com/user-attachments/assets/7eee27a5-221e-4c48-a235-03fb00618ebf" />
 
