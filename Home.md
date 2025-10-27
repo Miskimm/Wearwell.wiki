@@ -39,7 +39,5 @@ These updates improved **clarity**, **matching speed**, and **real-world usabili
 - JingYing Gu — Runner list, user flow & survey research, poster design
 - Zhuoyang Pei — Wearable technology & system design
 - Zhuoding Liu — Scheduling & users testing
-- Peilin Li — Login/homepage, Survey analyzed.
-
-
+- Peilin Li — Login/homepage, Survey analyzed & discover problems and chances.
 
