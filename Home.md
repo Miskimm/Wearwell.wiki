@@ -35,10 +35,11 @@ These updates improved **clarity**, **matching speed**, and **real-world usabili
 
 ## 👥 Team
 
-* **Hongbiao Ye** — Project lead, data analysis, integration
-* **JingYing Gu** — Runner list, user flow & survey research
-* **Zhuoyang Pei** — Wearable technology & system design
-* **Zhuoding Liu** — Scheduling & interface flow
-* **Peilin Li** — Login/homepage, research & usability testing
+- Hongbiao Ye — Project lead, survey making, integration
+- JingYing Gu — Runner list, user flow & survey research, poster design
+- Zhuoyang Pei — Wearable technology & system design
+- Zhuoding Liu — Scheduling & users testing
+- Peilin Li — Login/homepage, Survey analyzed.
+
 
 
