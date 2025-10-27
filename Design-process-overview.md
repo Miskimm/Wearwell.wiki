@@ -32,7 +32,7 @@ We through surveys, observation, our personal experience and experience to disco
 <img width="300" height="450" alt="505700790-fcd6cbbe-1f36-4698-b99f-1cf421fc904e" src="https://github.com/user-attachments/assets/7eee27a5-221e-4c48-a235-03fb00618ebf" />
 
 **Sensors → Web:** MAX30102 (BPM/SpO₂*), ADXL345 (accel/steps), DS18B20 (°C), GPS, DS1302 (RTC) → MCU emits **newline frames (1–5 Hz)**,
-Frames go over **HC-05 (Classic BT SPP)** → **Android Gateway** (parse, validate, throttle ≈1 Hz, upload) → **Firebase** (Auth, Firestore, Hosting) → **Web Client** (HTML/JS/React; realtime subscription; cadence/effort scoring).
+Frames go over **HC-05 (Classic BT SPP)** → **Android Gateway** → **Firebase** (Auth, Firestore, Hosting) → **Web Client**.
 *Why Android?* Browsers can’t speak Classic SPP; Android’s `BluetoothSocket` is stable and keeps the pipeline simple.
 
 
