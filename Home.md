@@ -3,6 +3,8 @@
 **WearWell** is a web-based prototype that connects runners through social and mobile technologies.
 It helps users find compatible running partners, set shared goals, and stay motivated through real-time tracking powered by wearable data.
 
+<img src="./1.jpg"/>
+
 This project was developed as part of **DECO3500 – Social & Mobile Computing** at **The University of Queensland**.
 
 ---
